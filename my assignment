@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><h1 id="top">Flavour of the world</h1>
+    <p>Example the culinary delights of various contries,
+         from <b>italy</b>'s renowned pizza to <b>japan</b>'s exquisite Sushi.</p>
+         <h2>signature Dishes</h2>
+         <ol><li>italy</li>
+         <ul><li>pizza</li><li>pasta</li></ul>
+        <li>japan</li>
+    <ul><li>tacos</li><li>Guacamole</li> </ul>
+<li>India</li><ul><li>biriyani</li><li>curry</li></ul>
+<li>Greece</li><ul><li>Gyro</li><li>Souvlaki</li></ul></ol>
+<p>"Cultyral diversity adds to the richness of our civillization."-Amitabh Bachchan</p>
+<h1>Benefits of Culinary Exploration</h1>
+<ul><li>Expending your palate</li><li>Learning about different cultures</li>
+<li>Appreciating global gastronomy</li></ul>
+<h1>MY Culinary journey</h1>
+<p><b>italy:</b></p>
+<ul><li>indulged in authentic italian pizza</li>
+<li>Explored various pasta dishes</li></ul>
+<p><b>japan:</b></p>
+<ul><li>Savored traditional Sushi rolls</li>
+<li>Tried the flavorful Ramen varieties</li></ul>
+<p><a href="#top">Discover more culinary wonders</a></p>
+</body>
+</html>
